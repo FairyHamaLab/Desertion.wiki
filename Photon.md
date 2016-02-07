@@ -26,22 +26,22 @@
 ## 参考サイト
 * [Photonのドキュメント](index.html)
 
-* [Unityで PhotonCloudを使ってリアルタイム・マルチプレイヤーゲームを作っちゃおう【導入編】](http://www.slideshare.net/GMOCloudJP/unity-photoncloud?related=1)</br>
+* [Unityで PhotonCloudを使ってリアルタイム・マルチプレイヤーゲームを作っちゃおう【導入編】](http://www.slideshare.net/GMOCloudJP/unity-photoncloud?related=1)  
 これ読めばサンプルゲーム起動までは一瞬でできる。ついでに応用編とか読むと良い。
 
-* [Unity関連の情報格納庫...のPhotonページ](http://ft-lab.ne.jp/cgi-bin-unity/wiki.cgi?page=unity_photon_cloud)</br>
+* [Unity関連の情報格納庫...のPhotonページ](http://ft-lab.ne.jp/cgi-bin-unity/wiki.cgi?page=unity_photon_cloud)  
 スクリプト関係の使い方が軽く書かれている。
 
-* [MercuryStudio](http://mrcrystd.blogspot.jp/2013/11/photoncloud_9.html)</br>
+* [MercuryStudio](http://mrcrystd.blogspot.jp/2013/11/photoncloud_9.html)  
 Photonのスクリプトチュートリアルてきな？
 
-* [How to create an online multiplayer game with Photon Unity Networking](http://www.paladinstudios.com/2014/05/08/how-to-create-an-online-multiplayer-game-with-photon-unity-networking/)</br>
+* [How to create an online multiplayer game with Photon Unity Networking](http://www.paladinstudios.com/2014/05/08/how-to-create-an-online-multiplayer-game-with-photon-unity-networking/)  
 Photonのスクリプトについての解説。英文だけどコードを読めばだいたい雰囲気が伝わる気がする。
 
-* [Photon Unity Networking Free内のソースよんだので覚え書きいろいろ。](https://gist.github.com/masayuki5160/8489056)</br>
+* [Photon Unity Networking Free内のソースよんだので覚え書きいろいろ。](https://gist.github.com/masayuki5160/8489056)  
 マッチングとか通信関係のソースコードがそのままペタリと貼ってあるから分かりやすい。
 
-* [グローバルゲームジャム2015で悩んだ事とかPhotonとか技術的な事とか](http://kanonji.info/blog/2015/01/29/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B8%E3%83%A3%E3%83%A02015%E3%81%A7%E6%82%A9%E3%82%93%E3%81%A0%E4%BA%8B%E3%81%A8%E3%81%8Bphoton%E3%81%A8%E3%81%8B%E6%8A%80/)</br>
+* [グローバルゲームジャム2015で悩んだ事とかPhotonとか技術的な事とか](http://kanonji.info/blog/2015/01/29/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B8%E3%83%A3%E3%83%A02015%E3%81%A7%E6%82%A9%E3%82%93%E3%81%A0%E4%BA%8B%E3%81%A8%E3%81%8Bphoton%E3%81%A8%E3%81%8B%E6%8A%80/)  
 Photonをある程度知った後に読むと良いかも。
 
-* [【Unity、PUN】Photon Unity Networkingのコールバックメソッド一覧](http://naichilab.blogspot.jp/2014/12/unitypunphoton-unity-networking.html)</br>
+* [【Unity、PUN】Photon Unity Networkingのコールバックメソッド一覧](http://naichilab.blogspot.jp/2014/12/unitypunphoton-unity-networking.html)  
