@@ -54,4 +54,4 @@ Photonとはオンラインゲームを簡単に作成するためのSaasであ�
 * [[BOSS|BOSSのネタ]]
 
 ## Unity知識
-[[Unity知識|Unity知識]]
+* [[uGUI|uGUI]]
